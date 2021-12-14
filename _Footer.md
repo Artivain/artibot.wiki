@@ -1,0 +1,1 @@
+Wiki Artibot - © [Artivain](https://artivain.com)
