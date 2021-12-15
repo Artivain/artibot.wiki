@@ -107,7 +107,7 @@ Exemple:
 | Option | Type | Descriptions |
 | --- | --- | --- |
 | checkInterval | int | Temps entre chaque rafraichissements (en milisecondes). |
-| notificationChannel | str] | Nom du salon Discord dans lequel envoyer les notifications. Si plus d'un salon est trouvé, tous auront les notifications. |
+| notificationChannel | str | Nom du salon Discord dans lequel envoyer les notifications. Si plus d'un salon est trouvé, tous auront les notifications. |
 | twitchChannels | arr | Liste des noms d'utilisateurs Twitch à surveiller pour les notifications. |
 | mentions | obj | Mentions selon le streamer. Accepte "everyone", "here" et les ID de rôles. Peut être laissé vide, par défaut aucune mention ne sera mise.
 | showGameIcon | bool | Montrer ou non l'icône du jeu. |
