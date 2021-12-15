@@ -19,7 +19,7 @@ Cette option s'adresse aux utilisateurs plus avancés.
 
 ### Installation
 
- - Télécharger la dernière version de Artibot (Stable ou unstable [🛈](lien à venir...))
+ - Télécharger la dernière version de Artibot (Stable ou unstable [^🛈^](lien à venir...))
  - Renommer le fichier private-example.json en private.json et remplir les informations requises
  - Personnaliser la configuration du bot dans config.json
  - Certains modules ont aussi besoin de clées privées dans un private.json et de configurations dans un config.json, plus d'information sur leur page respective
