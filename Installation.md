@@ -1,9 +1,13 @@
 Ce bot est auto-hébergé. Vous devez donc avoir un serveur supportant Node.js.
 
 ## Infogéré
+> Par nous (option la plus simple)
+
 Besoin d'une solution toute-en-un? Contactez-nous sur notre serveur Discord, nous avons un service d'hébergement optimisé pour Artibot et sans gestion de votre part.
 
-## Auto-hébergé par vous (VPS, Ordinateur personnel, Raspberry Pi...)
+## Auto-hébergé
+> Par vous (VPS, Ordinateur personnel, Raspberry Pi...)
+
 Cette option s'adresse aux utilisateurs plus avancés.
 
 ### Prérequis
