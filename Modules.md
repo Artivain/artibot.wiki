@@ -4,13 +4,14 @@ et de l'aide sur la configuration.
 ---
 
 ## core
-| Nom | Information |
+| Propriété | Information |
 | --- | --- |
 | Nom | Core |
 | Types | commands, message-menus, slash-commands, triggers, user-menus |
 | Configuration supplémentaire | ❎ |
 | Token supplémentaire | ❎ |
 | Développeur | Artivain |
+| Ajouté | v0.1.0 |
 
 Le module *Core* gère les fonctions de base du Artibot. Il est obligatoire pour le fonctionnement du bot et ne peut donc pas être désactivé dans la configuration.
 
@@ -61,13 +62,14 @@ Le module *Core* gère les fonctions de base du Artibot. Il est obligatoire pour
 ---
 
 ## twitch
-| Nom | Information |
+| Propriété | Information |
 | --- | --- |
 | Nom | TwitchMonitor |
 | Types | global |
 | Configuration supplémentaire | ✅ |
 | Token supplémentaire | ✅ |
 | Développeur | GoudronViande24 |
+| Ajouté | v0.2.0 |
 
 Ce module permet d'avoir des notifications pour les streams Twitch dans un ou plusieur channel Discord. Une configuration avancée permet de tout personnaliser.
 
@@ -136,13 +138,14 @@ Exemple:
 ---
 
 ## clocks
-| Nom | Information |
+| Propriété | Information |
 | --- | --- |
 | Nom | Clocks |
 | Types | global |
 | Configuration supplémentaire | ✅ |
 | Token supplémentaire | ✅ |
 | Développeur | GoudronViande24 |
+| Ajouté | v1.0.0 |
 
 Ce module permet de contrôler d'autres bots Discord pour s'en servir comme horloges. 
 
@@ -195,12 +198,44 @@ Liste des tokens Discord pour les bots qui serviront d'horloges. **Ne pas utilis
 ---
 
 ## reactionRole
-| Nom | Information |
+| Propriété | Information |
 | --- | --- |
 | Nom | ReactionRoles |
 | Types | global |
 | Configuration supplémentaire | ✅ |
 | Token supplémentaire | ❎ |
 | Développeur | Artivain |
+| Ajouté | v0.2.0 |
 
 Plus d'informations à venir...
+
+---
+
+## crypto
+| Propriété | Information |
+| --- | --- |
+| Nom | Crypto |
+| Types | slash-commands |
+| Configuration supplémentaire | ✅ |
+| Token supplémentaire | ❎ |
+| Développeur | GoudronViande24 |
+| Ajouté | v1.1.0 |
+
+Ce module ajoute une commande slash qui permet de voir la valeure d'une cryptomonaie au taux de change actuel. Utilises l'API publique de Coinbase.
+
+![](images/crypto.png)
+
+**Configuration**
+
+`config.json`
+
+Exemple: 
+```json
+{
+	"currencies": ["CAD", "EUR", "USD"]
+}
+```
+
+| Option | Type | Descriptions |
+| --- | --- | --- |
+| currencies | arr | Liste des devises qui seront montrées dans le message. |
