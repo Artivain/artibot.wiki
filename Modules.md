@@ -58,6 +58,8 @@ Le module *Core* gère les fonctions de base du Artibot. Il est obligatoire pour
 **Menus utilisateurs:**
  - Informations
 	 - Donne des informations sur l'utilisateur
+ - Avatar
+	 - Donne l'image de profil de l'utilisateur
 
 ---
 
