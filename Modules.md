@@ -28,50 +28,37 @@ et de l'aide sur la configuration.
 Le module *Core* gère les fonctions de base du Artibot. Il est obligatoire pour le fonctionnement du bot et ne peut donc pas être désactivé dans la configuration.
 
 **Commandes classiques:**
- - help
-	 - Description: Donne une liste des commandes disponibles avec le bot
-	 - Alias: commands, aide
-	 - Syntaxe: help [nom de la commande]
-	 - Cooldown: 5 secondes
- - info
-	 - Description: Donne plein d'informations sur le bot
-	 - Alias: infos, about
-	 - Cooldown: 5 secondes
- - ping
-	 - Description: Vérifie si le bot est en vie
-	 - Alias: latence, latency
-	 - Cooldown: 3 secondes
- - reload
-	 - Description: Recharge une commande
-	 - Syntaxe: reload \<nom de la commande>
-	 - Ne peut être exécutée que par le propriétaire du bot
+| Nom | Description | Syntaxe | Alias | Cooldown |
+| --- | --- | --- | --- | --- |
+| help | Donne une liste des commandes disponibles avec le bot | help [nom de la commande] | commands, aide | 5 secondes |
+| info | Donne des informations sur le bot | info | infos, about | 5 secondes |
+| ping | Vérifie si le bot est en vie | ping | latence, latency | 3 secondes |
+| reload | Recharge une commande. Ne peut être exécutée que par le propriétaire du bot. | reload \<nom de la commande> |  |  |
 
 **Menus message:**
- - Réaction
-	- Description: Le bot ajoute une réaction (✅) au message sur lequel l'intéraction a été exécutée
+| Nom | Description |
+| --- | --- |
+| Réaction | Le bot ajoute une réaction (✅) au message sur lequel l'intéraction a été exécutée |
 
 **Commandes slash**
- - embed
-	 - Description: Crée un embed et l'envoie dans le salon
-	 - Syntaxe: /embed \<titre> \<contenu> \<date> [footer] [couleur]
- - help
-	 - Description: Donne une liste des commandes ou de l'information sur une commande spécifique
- - info
-	 - Description: Obtenir de l'information sur ce bot
- - ping
-	 - Description: Vérifie si le bot est en vie
+| Nom | Description | Syntaxe |
+| --- | --- | --- |
+| embed | Crée un embed et l'envoie dans le salon | /embed \<titre> \<contenu> \<date> [footer] [couleur] |
+| help | Donne une liste des commandes slash | /help |
+| info | Obtenir de l'information sur ce bot | /info |
+| ping | Vérifie si le bot est en vie | /ping |
 
 **Triggers:**
- - 69
-	 - Réponds "Nice"
- - sus
-	 - Réponds ":sus:"
+| Nom | Description |
+| --- | --- |
+| 69 | Réponds "Nice" aux messages qui contiennent " 69 ".
+| sus | Réponds ":sus:" aux messages qui contiennent " sus ". |
 
 **Menus utilisateurs:**
- - Informations
-	 - Donne des informations sur l'utilisateur
- - Avatar
-	 - Donne l'image de profil de l'utilisateur
+| Nom | Description |
+| --- | --- |
+| Informations | Donne des informations sur l'utilisateur |
+| Avatar | Donne l'image de profil de l'utilisateur |
 
 ---
 
