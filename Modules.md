@@ -221,7 +221,22 @@ Liste des tokens Discord pour les bots qui serviront d'horloges. **Ne pas utilis
 | Développeur | Artivain |
 | Ajouté | v0.2.0 |
 
-Plus d'informations à venir...
+Permet aux utilisateurs d'obtenir des rôles en ajoutant une réaction à des messages. 
+
+**Configuration**
+
+`config.json`
+
+Exemple: 
+```json
+[
+	{
+		"messageId": "919056960865828865",
+		"reaction": "✅",
+		"roleId": "919056998727835660"
+	}
+]
+```
 
 ---
 
