@@ -263,6 +263,25 @@ Exemple:
 
 ---
 
+## chucknorris
+| Propriété | Information |
+| --- | --- |
+| Nom | ChuckNorris |
+| Types | commands |
+| Configuration supplémentaire | ❎ |
+| Token supplémentaire | ❎ |
+| Développeur | GoudronViande24 |
+| Ajouté | v1.1.0 |
+
+Commande simple qui donne une blague sur Chuck Norris.
+
+**Commandes**
+| Nom | Description | Syntaxe |
+| --- | --- | --- |
+| chucknorris | Dit une blague sur Chuck Norris | chucknorris |
+
+---
+
 ## giveaways
 | Propriété | Information |
 | --- | --- |
