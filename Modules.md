@@ -239,6 +239,11 @@ Ce module ajoute une commande slash qui permet de voir la valeure d'une cryptomo
 
 ![](images/crypto.png)
 
+**Commandes slash**
+| Nom | Description | Syntaxe |
+| --- | --- | --- |
+| crypto | Montre la valeur d'une cryptomonaie | /crypto \<cryptomonaie> |
+
 **Configuration**
 
 `config.json`
