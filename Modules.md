@@ -1,3 +1,15 @@
+**Types de modules**
+| Nom | Description |
+| --- | --- |
+| buttons | Permet d'enregistrer des boutons qui peuvent être utilisés par d'autres modules à travers de l'API Discord. |
+| commands | Commandes classiques. Fait une action lorsqu'un utilisateur envoit un message avec le préfixe suivi du nom de la commande. Peut avoir des arguments, séparés par des espaces. |
+| global | Module qui est exécuté lorsque le bot est connecté à Discord. Utilisé pour les modules plus avancés qui doivent toujours être en exécution par exemple, ou qui doivent faire seulement une action au démarrage. |
+| message-menu | Intéractions qui apparaissent dans le menu contextuel des messages. |
+| select-menu | Permet d'enregistrer des menus avec plusieurs options qui peuvent être utilisés par d'autres modules à travers l'API Discord. |
+| slash-commands | Commandes utilisant le nouveau système de Discord. Supporte les arguments, les permissions, les sous-commandes et plus. Ceci devrait être utilisé le plus possible au lieu des commandes classiques, car elles sont plus simples à utiliser et offrent plus d'options. |
+| triggers | Modules qui sont exécutés lorsque une certaine chaîne de caractères est détectée dans un message. |
+| user-menu | Intéractions qui apparaissent dans le menu contextuel des utilisateurs. |
+
 Voici la liste des modules inclus dans le Artibot, avec leur information 
 et de l'aide sur la configuration.
 
