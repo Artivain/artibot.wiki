@@ -263,6 +263,31 @@ Exemple:
 
 ---
 
+## giveaways
+| Propriété | Information |
+| --- | --- |
+| Nom | Giveaways |
+| Types | slash-commands |
+| Configuration supplémentaire | ❎ |
+| Token supplémentaire | ❎ |
+| Développeur | GoudronViande24 |
+| Ajouté | v1.3.1 |
+
+Ce module ajoute la possibilité de faire des giveaways et des drops.
+
+![](images/giveaways.png)
+
+**Commandes slash**
+| Nom | Description | Syntaxe |
+| --- | --- | --- |
+| giveaway create | Crée un giveaway. | /giveaway create \<prix> \<durée> \<gagnants> [créateur] [channel] |
+| giveaway create-drop | Crée un drop. | /giveaway create-drop \<prix> \<gagnants> [créateur] [channel] |
+| giveaway reroll | Trouve un nouveau gagnant pour un giveaway. | /giveaway reroll \<id> |
+| giveaway edit | Modifie un giveaway. | /giveaway edit \<id> \<option> \<valeur> | 
+| giveaway end | Termine immédiatement un giveaway. | /giveaway end \<id> |
+
+---
+
 ## moderation
 | Propriété | Information |
 | --- | --- |
