@@ -17,7 +17,7 @@ Cette option s'adresse aux utilisateurs plus avancés.
  - FNM (Optionnel mais recommandé pour simplifier la gestion de différentes versions de Node.js)
 
 ### Installation
- - Télécharger la dernière version de Artibot (Stable ou unstable [🛈](lien à venir...)) dans les [releases](https://github.com/Artivain/artibot/releases).
+ - Télécharger la dernière version de Artibot (Stable ou unstable [🛈](#quel-canal-de-mise-à-jour-choisir)) dans les [releases](https://github.com/Artivain/artibot/releases).
  - Renommer le fichier private-example.json en private.json et remplir les informations requises
  - Personnaliser la configuration du bot dans config.json
  - Certains modules ont aussi besoin de clées privées dans un private.json et de configurations dans un config.json, plus d'information sur leur page respective
