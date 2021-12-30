@@ -253,3 +253,23 @@ Exemple:
 | Option | Type | Descriptions |
 | --- | --- | --- |
 | currencies | arr | Liste des devises qui seront montrées dans le message. |
+
+---
+
+## moderation
+| Propriété | Information |
+| --- | --- |
+| Nom | Modération |
+| Types | slash-commands |
+| Configuration supplémentaire | ❎ |
+| Token supplémentaire | ❎ |
+| Développeur | GoudronViande24 |
+| Ajouté | v1.3.2 |
+
+Ce module ajoute des fonctionnalités de modération.
+
+**Commandes slash**
+| Nom | Description | Syntaxe |
+| --- | --- | --- |
+| mute | Rends muet un utilisateur. | /mute \<utilisateur> \<temps> [raison] |
+| unmute | Inverse de la commande mute | /unmute \<utilisateur> |
